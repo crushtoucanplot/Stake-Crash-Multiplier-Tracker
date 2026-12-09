@@ -26,4 +26,4 @@
 Ready to start analyzing? You can download the latest version of the application from the releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                         
+                                          
